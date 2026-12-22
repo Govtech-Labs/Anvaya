@@ -86,7 +86,7 @@ ANVAYA is that arrangement:
 
 ---
 
-## Design spine
+## Design 
 
 These are the patterns the fabric is built on. They are ordinary, named, and strict. That is what makes them reviewable.
 
